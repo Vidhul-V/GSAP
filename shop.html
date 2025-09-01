@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Men's Fashion Hub</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #1a1a1a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #ddd;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    section {
+      padding: 40px;
+      margin-bottom: 30px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    button {
+      background: #1a1a1a;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #333;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    .category-grid {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .category-card {
+      background: #eee;
+      padding: 20px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .category-card:hover {
+      background: #ddd;
+    }
+
+    .promo-banner {
+      background: #ffe0b2;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    .testimonials .testimonial {
+      margin-top: 20px;
+      font-style: italic;
+    }
+
+    footer {
+      background: #1a1a1a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .footer-links a {
+      margin: 0 10px;
+      color: #ccc;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    
+  .footer {
+  background-color: #1a1a1a;
+  color: #f1f1f1;
+  padding: 40px 0;
+  font-size: 15px;
+}
+
+.footer h5 {
+  color: #ffc107;
+  margin-bottom: 20px;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.footer i {
+  margin-right: 8px;
+  color: #ffc107;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Men's Fashion Hub</h1>
+    <nav>
+      <a href="#">Shirts</a>
+      <a href="#">Pants</a>
+      <a href="#">Watches</a>
+    </nav>
+  </header>
+
+  <section class="promo-banner">
+    <h2>🔥 End of Season Sale - Up to 50% Off!</h2>
+    <p>Limited time only. Grab your favorites now.</p>
+    <button>Shop Sale</button>
+  </section>
+
+
+  <section class="product-grid">
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/a5/23/7d/a5237d91247189ddbede7ca00946b949.jpg" alt="Men's Shirt" />
+      <h2>Smith Vintage Check Shirt_Red</h2>
+      <p>₹499</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/fe/e2/a8/fee2a8b40e0acd76830dea1b349af5b9.jpg" alt="Men's Pants" height="300px" /><br><br>
+      <h2>Hawai shirt</h2>
+      <p>₹899</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/dc/c6/59/dcc65977a8c14c71842308fdaa150be4.jpg" alt="Men's Watch" />
+      <h2> Pant</h2>
+      <p>₹999</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/dd/d7/75/ddd7758c7d382b2aa88ef95a044f4492.jpg" alt="Slim Fit Shirt" height="300px"/>
+      <h2>Slim Fit Pant</h2><br>
+      <p>₹999</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/99/ec/61/99ec6168c0b8cbce642e024718cc6cc4.jpg" alt="Casual Pants" />
+      <h2>Converse</h2><br>
+      <p>₹1099</p>
+      <button>Add to Cart</button>
+    </div>
+  
+  </section><br><br>
+
+
+  <section class="product-grid">
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/cc/22/16/cc2216b435b917b91e60e5b0372b569c.jpg" alt="Men's Shirt" />
+      <h2>New Balance</h2>
+      <p>₹2999</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/88/dc/1c/88dc1c3ab7fc882fd7d6e18fedb1efac.jpg" alt="Men's Pants" height="300px" />
+      <h2>Benyar Watch</h2>
+      <p>₹1299</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/d5/25/d6/d525d601ccf73c4d146043c062c0892b.jpg" alt="Men's Watch" />
+      <h2>Casio Watch</h2>
+      <p>₹3999</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/08/f9/f5/08f9f580c2a651ba72f6d93550763d35.jpg" alt="Slim Fit Shirt" height="300px" />
+      <h2>Casual Shirt</h2>
+      <p>₹1199</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/00/7e/a4/007ea4aeb8a8a153d384da4c446f6391.jpg" alt="Casual Pants" />
+      <h2>Shirt</h2>
+      <p>₹1099</p>
+      <button>Add to Cart</button>
+    </div>
+  
+  </section><br><br>
+
+
+  <section class="product-grid">
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/31/b7/28/31b7282baef26e423fdafdc047939e1f.jpg" alt="Men's Shirt" />
+      <h2>Nike Shoe</h2>
+      <p>₹2999</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/1e/84/25/1e84253a2919a2817ead87b9864a94f4.jpg" alt="Men's Pants" height="300px"/>
+      <h2>Linen Pants</h2>
+      <p>₹1299</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/c7/a8/7b/c7a87bd32325bd64e0d23b1fc719c558.jpg" alt="Men's Watch" height="300px" />
+      <h2> Polo Shirt</h2>
+      <p>₹899</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/736x/6e/63/43/6e63437da4c67b7e5a5bc9f84f6d3d00.jpg" alt="Slim Fit Shirt" height="300px" />
+      <h2>Denin Blue</h2>
+      <p>₹1499</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="https://i.pinimg.com/1200x/45/f6/d3/45f6d3d2aab1dfa41287aa8fc3df93e9.jpg" alt="Casual Pants" />
+      <h2>Casual t-Shirt</h2>
+      <p>₹599</p>
+      <button>Add to Cart</button>
+    </div>
+  
+  </section><br>
+
+
+
+  <!-- Footer -->
+
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+
+      <!-- About Section -->
+      <div class="col-md-4">
+        <h5>About Us</h5>
+        <p>OUTLET Store offers premium men's fashion with timeless style and modern trends. Quality you can trust, style you’ll love.</p>
+      </div>
+
+  
+      <!-- Contact Info -->
+      <div class="col-md-4">
+        <h5>Contact</h5>
+        <ul class="list-unstyled">
+          <li><i class="fa-solid fa-envelope"></i> support@OUTLETstore.in</li>
+          <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+          <li><i class="fa-brands fa-instagram"></i> @honeybeestore</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr />
+
+    <!-- Bottom Bar -->
+    <div class="text-center">
+      <p>&copy; 2025 OUTLET Store. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
+
+
